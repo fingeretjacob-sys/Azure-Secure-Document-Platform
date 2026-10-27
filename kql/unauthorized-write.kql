@@ -1,0 +1,12 @@
+StorageBlobLogs
+| where OperationName == "PutBlob"
+| where StatusCode == 403
+| where StatusText == "AuthorizationPermissionMismatch"
+| project
+    TimeGenerated,
+    AccountName,
+    OperationName,
+    AuthenticationType,
+    StatusCode,
+    StatusText
+| order by TimeGenerated desc
