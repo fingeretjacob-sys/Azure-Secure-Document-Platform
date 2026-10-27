@@ -1,1 +1,9 @@
-
+StorageBlobLogs
+| where OperationName in ("GetBlob", "PutBlob")
+| project
+    TimeGenerated,
+    OperationName,
+    AuthenticationType,
+    StatusCode,
+    StatusText
+| order by TimeGenerated desc
