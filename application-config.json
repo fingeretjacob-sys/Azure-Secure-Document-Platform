@@ -1,0 +1,6 @@
+{
+  "environment": "SecureAccessLab",
+  "classification": "Synthetic",
+  "owner": "LabUser",
+  "purpose": "Azure RBAC testing"
+}
